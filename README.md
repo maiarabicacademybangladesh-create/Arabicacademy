@@ -4,6 +4,8 @@
 
 ```
 index.html, sw.js        ← গিটহাব পেজেস (ফ্রন্টএন্ড)
+manifest.webmanifest     ← অ্যাপ ইনস্টলের তথ্য
+icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png  ← অ্যাপের আইকন
 apps-script/Code.gs      ← গুগল সীটের Apps Script (ব্যাকএন্ড)
 apps-script/appsscript.json
 ```
@@ -56,6 +58,17 @@ const DEFAULT_API='https://script.google.com/macros/s/XXXXXXXX/exec';
 | `director.jpg` | মেনুতে মুহতামিমের ছবি |
 | `sign-muhtamim.png` | PDF-এ মুহতামিমের স্বাক্ষর (স্বচ্ছ ব্যাকগ্রাউন্ড ভালো) |
 | `sign-nazem.png` | PDF-এ নাযেমে তালিমাতের স্বাক্ষর |
+
+## ফোনে অ্যাপ হিসেবে ইনস্টল
+
+- **অ্যান্ড্রয়েড (Chrome):** সাইট খুলে মেনুর (☰) **"📲 অ্যাপ হিসেবে ইনস্টল করুন"** চাপুন, অথবা Chrome এর ⋮ মেনু → **Install app**।
+- **আইফোন (Safari):** শেয়ার (⬆) বোতাম → **Add to Home Screen**।
+- কম্পিউটারে Chrome/Edge এর ঠিকানা-বারের ডানে ইনস্টল আইকন আসবে।
+- ইনস্টলের জন্য সাইট অবশ্যই `https://` এ খুলতে হবে (গিটহাব পেজেসে এটা নিজেই থাকে)।
+
+## প্রবেশপত্রের রং বদলানো
+
+`index.html` এ `function drawAdmit` এর প্রথম লাইনে `G`, `D`, `GD`, `M` নামে চারটি রং আছে (বর্তমানে গাঢ় নীল ও সোনালি)। ওগুলোর হেক্স কোড বদলালে মূল রং বদলাবে।
 
 ## নিরাপত্তা ও সতর্কতা
 

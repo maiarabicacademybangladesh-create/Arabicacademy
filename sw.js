@@ -2,8 +2,8 @@
  * - নিজের সাইটের ফাইল: আগে নেটওয়ার্ক (নতুন সংস্করণ পেতে), না পেলে জমা থেকে (অফলাইনে চালাতে)
  * - গুগল স্ক্রিপ্ট API ও অন্য সাইটের অনুরোধে হাত দেয় না
  */
-const CACHE = 'madrasa-v1';
-const SHELL = ['./', 'index.html'];
+const CACHE = 'madrasa-v3';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {}));
